@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us | Leo Automotives</title>
+<meta name="claude:search" content="About Leo Automotives: the company story since 2015, growth from 2 to 17 CNC machines, leadership, vision, mission and a milestones timeline.">
+<meta name="description" content="About Leo Automotives: the company story since 2015, growth from 2 to 17 CNC machines, leadership, vision, mission and a milestones timeline.">
+<link rel="canonical" href="https://leoautomotives.com/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leo Automotives">
+<meta property="og:title" content="About us | Leo Automotives">
+<meta property="og:description" content="About Leo Automotives: the company story since 2015, growth from 2 to 17 CNC machines, leadership, vision, mission and a milestones timeline.">
+<meta property="og:url" content="https://leoautomotives.com/about.html">
+<meta property="og:image" content="https://leoautomotives.com/assets/icons/icon-512.png">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#0A65A0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>try{if(sessionStorage.getItem('leoSeen'))document.documentElement.classList.add('leo-seen')}catch(x){}</script>
+<style>
+/* Leo Automotives: script-reveal loading animation */
+.leo-loader {
+  --leo-ink: #0A65A0;          /* logo colour */
+  --leo-bg: #ffffff;           /* overlay background */
+  --leo-size: min(180px, 40vmin);
+  --leo-cycle: 3.6s;           /* one full write + hold + fade */
+  position: fixed; inset: 0; z-index: 9999;
+  display: grid; place-items: center;
+  background: var(--leo-bg);
+  transition: opacity .5s ease, visibility .5s ease;
+}
+.leo-loader.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
+.leo-loader__logo { width: var(--leo-size); height: auto; overflow: visible; display: block; }
+.leo-loader__ink { fill: var(--leo-ink); transform-origin: 50% 50%; transform-box: fill-box;
+  animation: leo-fade var(--leo-cycle) ease-in-out infinite; }
+
+/* the "pen" strokes that uncover the logo, in writing order */
+.leo-pen { fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 1 2; stroke-dashoffset: 1.01;
+  animation: var(--leo-cycle) infinite both; }
+.leo-pen--ring { stroke-width: 10;  animation-name: leo-ring; }
+.leo-pen--l    { stroke-width: 13;  animation-name: leo-l; }
+.leo-pen--eo   { stroke-width: 12;  animation-name: leo-eo; }
+
+@keyframes leo-ring {
+  0%       { stroke-dashoffset: 1.01; animation-timing-function: cubic-bezier(.55,0,.35,1); }
+  30%, 100% { stroke-dashoffset: 0; }
+}
+@keyframes leo-l {
+  0%, 8%   { stroke-dashoffset: 1.01; animation-timing-function: cubic-bezier(.45,.05,.4,1); }
+  45%, 100% { stroke-dashoffset: 0; }
+}
+@keyframes leo-eo {
+  0%, 43%  { stroke-dashoffset: 1.01; animation-timing-function: cubic-bezier(.45,.05,.45,1); }
+  70%, 100% { stroke-dashoffset: 0; }
+}
+/* hold the finished logo, then a soft fade before the next write */
+@keyframes leo-fade {
+  0%       { opacity: 1; transform: scale(1); }
+  72%      { transform: scale(1); }
+  80%      { transform: scale(1.04); }
+  88%      { opacity: 1; transform: scale(1); }
+  98%      { opacity: 0; }
+  100%     { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leo-pen { animation: none; stroke-dashoffset: 0; }
+  .leo-loader__ink { animation: leo-breathe 1.6s ease-in-out infinite alternate; }
+  @keyframes leo-breathe { from { opacity: .45; } to { opacity: 1; } }
+}
+</style>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="leo-loader" class="leo-loader" data-min-ms="2600">
+  <svg class="leo-loader__logo" viewBox="-1 -2 137 137" role="img" aria-label="Leo Automotives">
+    <defs>
+      <mask id="leoRingMask" maskUnits="userSpaceOnUse" x="-1" y="-2" width="137" height="137">
+        <path class="leo-pen leo-pen--ring" pathLength="1" d="M10.54,92.60 A63.1,63.1 0 0 1 120.04,30.64 A63.1,63.1 0 0 1 21.58,108.96"/>
+      </mask>
+      <mask id="leoScriptMask" maskUnits="userSpaceOnUse" x="-1" y="-2" width="137" height="137">
+        <path class="leo-pen leo-pen--l" pathLength="1" d="M38,35 C35.5,37 31,40 30.5,45 C30,50 34,52.5 40,51.5 C46,50.5 49,47 51.5,40 C54.5,31 58,22 64,18.5 C70,15.5 77,15 80.5,18 C84,22 82,29 77.5,34.5 C73,40 65,45.5 57,48.5 C51,51.5 47,56 45,61 C42,69 39,79 36,87 C34,92 33,94 29,94.5 C24,95 16,95 10.5,97.5 C6,100 6.5,105 11,106.5 C16,108 22,106 27,102.5 C31,99.5 34,98 38,100 C46,104 55,110 64,111 C72,111.5 78,108.5 83.5,103.5"/>
+        <path class="leo-pen leo-pen--eo" pathLength="1" d="M64.5,82 C69,79 74,74 76,68.5 C78,63 75,60 70,60.5 C63,61.5 57,68 55.5,76 C54,84 58,90 65,91 C72,92 78,89 82,86.5 C85,84 85,76 87,72 C89.5,67 93,63 96.5,62.5 C92,68 90,78 91,85 C92,90 97,92 103,90 C107,88 106,85 104,83 C99,79 98.5,72 99.5,66 C101,61 106,59 110,61 C115,64 116,72 113,79 C112,82 113,85 117,85.5 C120,85.8 123,85 125,84"/>
+      </mask>
+    </defs>
+    <g class="leo-loader__ink">
+      <path mask="url(#leoRingMask)" d="M6.026,91.389 A66.75,66.75 0 1 1 20.590,113.188 L27.628,109.817 A59.45,59.45 0 1 0 12.821,88.718 Z"/>
+      <path mask="url(#leoScriptMask)" fill-rule="evenodd" d="M63.25,115.18 C57.76,114.52 51.49,111.75 43.50,106.44 C39.95,104.08 38.45,103.16 36.88,102.37 C32.93,100.40 32.60,100.44 29.09,103.28 C22.21,108.85 13.94,110.67 8.34,107.86 C2.79,105.07 3.00,98.69 8.75,95.30 C11.49,93.68 14.47,93.07 19.69,93.07 C22.43,93.06 24.52,93.12 25.58,93.23 C28.03,93.49 28.93,93.17 29.60,91.84 C30.15,90.73 32.63,83.85 34.74,77.56 C35.62,74.95 36.62,72.00 36.97,71.00 C37.32,70.00 38.00,68.01 38.48,66.56 C38.96,65.12 39.92,62.26 40.61,60.22 C42.57,54.44 42.54,54.34 38.50,54.20 C29.99,53.89 26.30,49.91 28.00,42.88 C29.41,37.06 36.70,31.32 38.20,34.84 C38.47,35.46 38.42,36.00 37.88,38.24 C36.96,42.14 37.20,44.08 38.77,45.43 C40.13,46.59 43.38,47.39 44.47,46.83 C45.25,46.42 45.62,45.63 48.50,38.06 C49.79,34.68 49.92,34.38 51.28,31.76 C54.93,24.73 59.86,19.75 66.58,16.31 C71.64,13.72 78.11,13.17 81.88,15.02 C86.95,17.51 87.39,25.32 82.88,32.68 C80.01,37.36 72.95,43.63 67.06,46.73 C63.04,48.84 61.30,49.71 60.56,49.97 C60.15,50.11 58.50,50.68 56.89,51.23 C52.78,52.64 52.80,52.63 51.69,55.70 C51.33,56.73 50.57,58.83 50.00,60.38 C47.97,65.96 47.08,68.53 43.57,79.00 C41.22,85.98 40.93,86.74 38.84,91.06 C36.75,95.40 36.69,95.26 41.81,98.15 C53.18,104.54 60.46,106.98 67.44,106.71 C72.58,106.51 77.11,105.19 81.01,102.74 C84.50,100.55 85.51,103.13 82.69,107.06 C79.98,110.85 75.14,113.77 69.74,114.88 C68.48,115.14 64.47,115.32 63.25,115.18 Z M19.60,103.56 C21.47,103.12 24.39,101.35 25.18,100.19 C26.11,98.81 25.22,98.02 22.14,97.49 C17.26,96.65 14.12,97.87 14.12,100.60 C14.12,103.07 16.42,104.31 19.60,103.56 Z M62.61,94.25 C59.16,93.70 56.92,92.60 54.94,90.47 C51.87,87.18 51.10,84.42 51.63,78.69 C52.28,71.62 57.40,64.15 63.79,60.96 C68.03,58.85 73.49,57.88 76.52,58.72 C83.98,60.78 84.55,68.16 77.77,75.04 C71.45,81.46 64.61,85.44 63.06,83.60 C62.31,82.71 62.77,81.93 65.45,79.49 C71.67,73.83 74.12,70.11 74.12,66.30 C74.13,59.92 66.36,62.29 62.39,69.88 C57.53,79.16 59.50,87.45 66.81,88.50 C70.55,89.03 73.92,88.36 77.67,86.36 C82.18,83.94 83.34,82.59 83.69,79.37 C84.11,75.46 85.28,72.28 87.55,68.90 C91.99,62.28 95.76,59.61 97.08,62.15 C97.47,62.92 97.24,63.58 96.10,64.88 C90.82,70.87 90.16,82.10 94.81,86.82 C97.03,89.07 100.15,89.37 102.87,87.62 C104.76,86.40 104.85,85.07 103.16,83.71 C98.56,80.04 96.72,74.16 97.82,66.64 C98.26,63.65 98.70,62.88 101.52,60.19 C106.46,55.46 114.13,57.69 116.62,64.58 C118.26,69.13 117.83,74.07 115.28,79.69 C113.96,82.60 114.58,83.41 118.25,83.59 C120.55,83.69 122.81,83.42 124.72,82.81 C125.44,82.58 125.71,84.44 125.18,86.01 C124.64,87.66 123.38,89.22 123.38,88.25 C123.37,87.09 123.05,87.01 118.80,87.02 C116.18,87.03 114.87,86.98 113.56,86.82 C110.79,86.47 110.13,86.66 107.88,88.43 C105.02,90.68 102.68,91.97 100.25,92.64 C96.29,93.72 96.75,93.65 94.56,93.59 C90.54,93.48 88.45,92.42 85.82,89.14 C83.87,86.72 83.41,86.71 80.26,89.05 C76.69,91.70 73.69,93.05 69.22,94.02 C67.91,94.30 63.85,94.44 62.61,94.25 Z M109.00,79.40 C110.40,78.00 110.75,71.11 109.61,67.41 C108.42,63.54 105.27,62.19 102.75,64.46 C100.17,66.78 100.57,72.27 103.61,76.25 C106.07,79.47 107.88,80.52 109.00,79.40 Z M58.42,45.44 C65.67,43.90 73.06,38.72 75.82,33.24 C78.77,27.36 78.38,21.32 74.94,19.69 C70.63,17.65 64.77,21.40 61.86,28.06 C61.47,28.96 60.95,30.12 60.71,30.65 C60.05,32.08 58.73,35.57 57.69,38.62 C57.19,40.10 56.57,41.88 56.33,42.56 C55.40,45.15 55.99,45.95 58.42,45.44 Z"/>
+    </g>
+  </svg>
+</div>
+<header class="top" id="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="-1 -2 137 137" aria-hidden="true"><path d="M6.026,91.389 A66.75,66.75 0 1 1 20.590,113.188 L27.628,109.817 A59.45,59.45 0 1 0 12.821,88.718 Z"/>
+<path fill-rule="evenodd" d="M63.25,115.18 C57.76,114.52 51.49,111.75 43.50,106.44 C39.95,104.08 38.45,103.16 36.88,102.37 C32.93,100.40 32.60,100.44 29.09,103.28 C22.21,108.85 13.94,110.67 8.34,107.86 C2.79,105.07 3.00,98.69 8.75,95.30 C11.49,93.68 14.47,93.07 19.69,93.07 C22.43,93.06 24.52,93.12 25.58,93.23 C28.03,93.49 28.93,93.17 29.60,91.84 C30.15,90.73 32.63,83.85 34.74,77.56 C35.62,74.95 36.62,72.00 36.97,71.00 C37.32,70.00 38.00,68.01 38.48,66.56 C38.96,65.12 39.92,62.26 40.61,60.22 C42.57,54.44 42.54,54.34 38.50,54.20 C29.99,53.89 26.30,49.91 28.00,42.88 C29.41,37.06 36.70,31.32 38.20,34.84 C38.47,35.46 38.42,36.00 37.88,38.24 C36.96,42.14 37.20,44.08 38.77,45.43 C40.13,46.59 43.38,47.39 44.47,46.83 C45.25,46.42 45.62,45.63 48.50,38.06 C49.79,34.68 49.92,34.38 51.28,31.76 C54.93,24.73 59.86,19.75 66.58,16.31 C71.64,13.72 78.11,13.17 81.88,15.02 C86.95,17.51 87.39,25.32 82.88,32.68 C80.01,37.36 72.95,43.63 67.06,46.73 C63.04,48.84 61.30,49.71 60.56,49.97 C60.15,50.11 58.50,50.68 56.89,51.23 C52.78,52.64 52.80,52.63 51.69,55.70 C51.33,56.73 50.57,58.83 50.00,60.38 C47.97,65.96 47.08,68.53 43.57,79.00 C41.22,85.98 40.93,86.74 38.84,91.06 C36.75,95.40 36.69,95.26 41.81,98.15 C53.18,104.54 60.46,106.98 67.44,106.71 C72.58,106.51 77.11,105.19 81.01,102.74 C84.50,100.55 85.51,103.13 82.69,107.06 C79.98,110.85 75.14,113.77 69.74,114.88 C68.48,115.14 64.47,115.32 63.25,115.18 Z M19.60,103.56 C21.47,103.12 24.39,101.35 25.18,100.19 C26.11,98.81 25.22,98.02 22.14,97.49 C17.26,96.65 14.12,97.87 14.12,100.60 C14.12,103.07 16.42,104.31 19.60,103.56 Z M62.61,94.25 C59.16,93.70 56.92,92.60 54.94,90.47 C51.87,87.18 51.10,84.42 51.63,78.69 C52.28,71.62 57.40,64.15 63.79,60.96 C68.03,58.85 73.49,57.88 76.52,58.72 C83.98,60.78 84.55,68.16 77.77,75.04 C71.45,81.46 64.61,85.44 63.06,83.60 C62.31,82.71 62.77,81.93 65.45,79.49 C71.67,73.83 74.12,70.11 74.12,66.30 C74.13,59.92 66.36,62.29 62.39,69.88 C57.53,79.16 59.50,87.45 66.81,88.50 C70.55,89.03 73.92,88.36 77.67,86.36 C82.18,83.94 83.34,82.59 83.69,79.37 C84.11,75.46 85.28,72.28 87.55,68.90 C91.99,62.28 95.76,59.61 97.08,62.15 C97.47,62.92 97.24,63.58 96.10,64.88 C90.82,70.87 90.16,82.10 94.81,86.82 C97.03,89.07 100.15,89.37 102.87,87.62 C104.76,86.40 104.85,85.07 103.16,83.71 C98.56,80.04 96.72,74.16 97.82,66.64 C98.26,63.65 98.70,62.88 101.52,60.19 C106.46,55.46 114.13,57.69 116.62,64.58 C118.26,69.13 117.83,74.07 115.28,79.69 C113.96,82.60 114.58,83.41 118.25,83.59 C120.55,83.69 122.81,83.42 124.72,82.81 C125.44,82.58 125.71,84.44 125.18,86.01 C124.64,87.66 123.38,89.22 123.38,88.25 C123.37,87.09 123.05,87.01 118.80,87.02 C116.18,87.03 114.87,86.98 113.56,86.82 C110.79,86.47 110.13,86.66 107.88,88.43 C105.02,90.68 102.68,91.97 100.25,92.64 C96.29,93.72 96.75,93.65 94.56,93.59 C90.54,93.48 88.45,92.42 85.82,89.14 C83.87,86.72 83.41,86.71 80.26,89.05 C76.69,91.70 73.69,93.05 69.22,94.02 C67.91,94.30 63.85,94.44 62.61,94.25 Z M109.00,79.40 C110.40,78.00 110.75,71.11 109.61,67.41 C108.42,63.54 105.27,62.19 102.75,64.46 C100.17,66.78 100.57,72.27 103.61,76.25 C106.07,79.47 107.88,80.52 109.00,79.40 Z M58.42,45.44 C65.67,43.90 73.06,38.72 75.82,33.24 C78.77,27.36 78.38,21.32 74.94,19.69 C70.63,17.65 64.77,21.40 61.86,28.06 C61.47,28.96 60.95,30.12 60.71,30.65 C60.05,32.08 58.73,35.57 57.69,38.62 C57.19,40.10 56.57,41.88 56.33,42.56 C55.40,45.15 55.99,45.95 58.42,45.44 Z"/></svg><span>Leo Automotives<small>Precision machined components</small></span></a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html" aria-current=page>About us</a><a href="capabilities.html">Capabilities</a><a href="infrastructure.html">Infrastructure</a><a href="products.html">Products</a><a href="quality.html">Quality</a><a href="team.html">Team</a><a href="contact.html">Contact</a><a class="cta" href="contact.html#enquiry">Request a quote</a></nav>
+</div></header>
+<main id="main">
+<section class="band page-hero"><div class="grid-bg" style="position:absolute;inset:0;opacity:.12;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:32px 32px"></div>
+<div class="wrap"><div><h1>About us</h1><p>Founded in 2015 in Hosur, built on precision and customer trust.</p></div><svg class="draw" viewBox="0 0 420 170" aria-hidden="true"><path class="f" d="M154.8,50.6 L159.8,45.6 L181.1,45.6 L181.1,14.0 L228.4,14.0 L228.4,35.0 L260.2,35.0 L265.2,40.0 L265.2,130.0 L260.2,135.0 L228.4,135.0 L228.4,156.0 L181.1,156.0 L181.1,124.4 L159.8,124.4 L154.8,119.4 Z"/><path class="o" d="M154.8,50.6 L159.8,45.6 L181.1,45.6 L181.1,14.0 L228.4,14.0 L228.4,35.0 L260.2,35.0 L265.2,40.0 L265.2,130.0 L260.2,135.0 L228.4,135.0 L228.4,156.0 L181.1,156.0 L181.1,124.4 L159.8,124.4 L154.8,119.4 Z"/><line class="o" x1="181.1" y1="45.6" x2="181.1" y2="124.4"/><line class="h" x1="183.1" y1="38.1" x2="226.4" y2="38.1"/><line class="h" x1="183.1" y1="61.6" x2="226.4" y2="61.6"/><line class="h" x1="183.1" y1="85.0" x2="226.4" y2="85.0"/><line class="h" x1="183.1" y1="108.4" x2="226.4" y2="108.4"/><line class="h" x1="183.1" y1="131.9" x2="226.4" y2="131.9"/><line class="o" x1="228.4" y1="35.0" x2="228.4" y2="135.0"/><line class="o" stroke-dasharray="6 4" x1="154.8" y1="58.7" x2="265.2" y2="58.7"/><line class="o" stroke-dasharray="6 4" x1="154.8" y1="111.3" x2="265.2" y2="111.3"/><line class="c" x1="142.8" y1="85.0" x2="277.2" y2="85.0"/></svg></div></section>
+<section class="band"><div class="wrap two">
+<div><h2>Our story</h2>
+<p>Leo Automotives was founded in 2015 by Mr. Leo Antony Raj, with one aim: to deliver high-quality precision machined components built to each customer's needs.</p>
+<p>It began as a small unit with a few machines and a small team. Backed by a committed workforce and loyal customers, it has grown into a company that serves many industries needing outsourced precision machining, with a steady focus on the domestic automotive market.</p>
+<h3 style="margin-top:28px">Customer-focused growth</h3>
+<p>Our growth has been steady and planned, driven by customer satisfaction. We keep improving our products, systems and practices, and we are a preferred supplier to several reputed Indian manufacturers.</p>
+<h3 style="margin-top:28px">Expertise</h3>
+<p>Production is run by qualified engineers with both technical and administrative skills. Modern machinery and clear processes support precision, consistency and on-time delivery, round the clock.</p></div>
+<div><h2>Growth and expansion</h2>
+<ul class="ticks"><li>Our plant at C-8, SIDCO Industrial Estate, Hosur: 9,300 sq. ft built-up on 50 cents of land, with newer machining technology.</li>
+<li>A full-process plant: cutting, CNC turning, VMC, polygon milling, thread rolling, punching and a quality lab under one roof.</li>
+<li>The plant runs 24/7 on two shifts for productivity and on-time delivery.</li></ul>
+<div class="stats" style="border-radius:10px;overflow:hidden;margin-top:18px"><div><b>2 → 17</b><span>CNC machines</span></div><div><b>28</b><span>Staff and workers</span></div></div></div>
+</div></section>
+
+<section class="band steel"><div class="wrap two" style="align-items:center">
+<figure class="shot portrait"><img src="assets/photos/md-leo-antony-raj.jpg" width="646" height="900" alt="Mr. Leo Antony Raj, Managing Director of Leo Automotives" loading="lazy"></figure>
+<div><h2>Leadership</h2><h3>Mr. Leo Antony Raj, Managing Director</h3>
+<p>Mr. Leo Antony Raj holds an MBA in Marketing and has more than ten years of hands-on experience in the machining industry. He combines technical knowledge with business strategy, and has built a team culture centred on quality, new ideas and customer focus.</p>
+<p>Under his leadership the company keeps raising its standards of quality, service and reputation.</p></div>
+</div></section>
+
+<section class="band deep"><div class="wrap two">
+<div><h2>Vision</h2><p class="lede" style="font-size:22px;color:var(--ink)">To become one of the leading manufacturers of precision turned components for the automotive sector in South India.</p></div>
+<div><h2>Mission</h2><ul class="ticks"><li>Supply high-precision parts made to customer specifications</li><li>Offer competitive prices without lowering quality</li><li>Give excellent service to every customer, from small businesses to large manufacturers</li></ul></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+<div><h2>Milestones</h2><p class="lede">A decade of steady, planned growth, one machine at a time.</p></div>
+<ol class="tl"><li><b>2015</b>Company founded with 2 CNC turning centres</li><li><b>2016</b>Capacity added: 4 more turning centres. Dedicated facility opened in Hosur</li><li><b>2018</b>2 more turning centres, thread rolling, and quality instruments including a profile projector</li><li><b>2019</b>Another turning centre added for customer business</li><li><b>2020</b>Another turning centre added for new customer business</li><li><b>2021</b>3-ton material handling lift installed; power backup to avoid interruptions</li><li><b>2022–23</b>1 more thread rolling machine</li><li><b>2024–25</b>3 more turning centres</li><li><b>2025</b>ISO 9001:2015 certified by LMS Certifications</li><li><b>2025–26</b>C-8 plant set up as a full factory: turning centres, VMC, cutting machines and polygon milling</li><li class="next"><b>Next</b>IATF 16949:2016 certification (planned)</li></ol>
+</div></section>
+</main>
+<section class="band ctab"><div class="wrap row" style="justify-content:space-between;gap:24px">
+<div><h2>Have a drawing? Get a quote.</h2><p style="margin:0">Send us your drawing and quantities, and our team will come back with a price and lead time.</p></div>
+<div class="row"><a class="btn pri" href="contact.html#enquiry">Send us your drawing</a><a class="btn sec" href="tel:+919944116666">Call +91 99441 16666</a></div>
+</div></section>
+<footer><div class="band" style="padding-bottom:0"><div class="wrap">
+<div class="grid">
+<div><a class="brand" href="index.html"><svg viewBox="-1 -2 137 137" aria-hidden="true"><path d="M6.026,91.389 A66.75,66.75 0 1 1 20.590,113.188 L27.628,109.817 A59.45,59.45 0 1 0 12.821,88.718 Z"/>
+<path fill-rule="evenodd" d="M63.25,115.18 C57.76,114.52 51.49,111.75 43.50,106.44 C39.95,104.08 38.45,103.16 36.88,102.37 C32.93,100.40 32.60,100.44 29.09,103.28 C22.21,108.85 13.94,110.67 8.34,107.86 C2.79,105.07 3.00,98.69 8.75,95.30 C11.49,93.68 14.47,93.07 19.69,93.07 C22.43,93.06 24.52,93.12 25.58,93.23 C28.03,93.49 28.93,93.17 29.60,91.84 C30.15,90.73 32.63,83.85 34.74,77.56 C35.62,74.95 36.62,72.00 36.97,71.00 C37.32,70.00 38.00,68.01 38.48,66.56 C38.96,65.12 39.92,62.26 40.61,60.22 C42.57,54.44 42.54,54.34 38.50,54.20 C29.99,53.89 26.30,49.91 28.00,42.88 C29.41,37.06 36.70,31.32 38.20,34.84 C38.47,35.46 38.42,36.00 37.88,38.24 C36.96,42.14 37.20,44.08 38.77,45.43 C40.13,46.59 43.38,47.39 44.47,46.83 C45.25,46.42 45.62,45.63 48.50,38.06 C49.79,34.68 49.92,34.38 51.28,31.76 C54.93,24.73 59.86,19.75 66.58,16.31 C71.64,13.72 78.11,13.17 81.88,15.02 C86.95,17.51 87.39,25.32 82.88,32.68 C80.01,37.36 72.95,43.63 67.06,46.73 C63.04,48.84 61.30,49.71 60.56,49.97 C60.15,50.11 58.50,50.68 56.89,51.23 C52.78,52.64 52.80,52.63 51.69,55.70 C51.33,56.73 50.57,58.83 50.00,60.38 C47.97,65.96 47.08,68.53 43.57,79.00 C41.22,85.98 40.93,86.74 38.84,91.06 C36.75,95.40 36.69,95.26 41.81,98.15 C53.18,104.54 60.46,106.98 67.44,106.71 C72.58,106.51 77.11,105.19 81.01,102.74 C84.50,100.55 85.51,103.13 82.69,107.06 C79.98,110.85 75.14,113.77 69.74,114.88 C68.48,115.14 64.47,115.32 63.25,115.18 Z M19.60,103.56 C21.47,103.12 24.39,101.35 25.18,100.19 C26.11,98.81 25.22,98.02 22.14,97.49 C17.26,96.65 14.12,97.87 14.12,100.60 C14.12,103.07 16.42,104.31 19.60,103.56 Z M62.61,94.25 C59.16,93.70 56.92,92.60 54.94,90.47 C51.87,87.18 51.10,84.42 51.63,78.69 C52.28,71.62 57.40,64.15 63.79,60.96 C68.03,58.85 73.49,57.88 76.52,58.72 C83.98,60.78 84.55,68.16 77.77,75.04 C71.45,81.46 64.61,85.44 63.06,83.60 C62.31,82.71 62.77,81.93 65.45,79.49 C71.67,73.83 74.12,70.11 74.12,66.30 C74.13,59.92 66.36,62.29 62.39,69.88 C57.53,79.16 59.50,87.45 66.81,88.50 C70.55,89.03 73.92,88.36 77.67,86.36 C82.18,83.94 83.34,82.59 83.69,79.37 C84.11,75.46 85.28,72.28 87.55,68.90 C91.99,62.28 95.76,59.61 97.08,62.15 C97.47,62.92 97.24,63.58 96.10,64.88 C90.82,70.87 90.16,82.10 94.81,86.82 C97.03,89.07 100.15,89.37 102.87,87.62 C104.76,86.40 104.85,85.07 103.16,83.71 C98.56,80.04 96.72,74.16 97.82,66.64 C98.26,63.65 98.70,62.88 101.52,60.19 C106.46,55.46 114.13,57.69 116.62,64.58 C118.26,69.13 117.83,74.07 115.28,79.69 C113.96,82.60 114.58,83.41 118.25,83.59 C120.55,83.69 122.81,83.42 124.72,82.81 C125.44,82.58 125.71,84.44 125.18,86.01 C124.64,87.66 123.38,89.22 123.38,88.25 C123.37,87.09 123.05,87.01 118.80,87.02 C116.18,87.03 114.87,86.98 113.56,86.82 C110.79,86.47 110.13,86.66 107.88,88.43 C105.02,90.68 102.68,91.97 100.25,92.64 C96.29,93.72 96.75,93.65 94.56,93.59 C90.54,93.48 88.45,92.42 85.82,89.14 C83.87,86.72 83.41,86.71 80.26,89.05 C76.69,91.70 73.69,93.05 69.22,94.02 C67.91,94.30 63.85,94.44 62.61,94.25 Z M109.00,79.40 C110.40,78.00 110.75,71.11 109.61,67.41 C108.42,63.54 105.27,62.19 102.75,64.46 C100.17,66.78 100.57,72.27 103.61,76.25 C106.07,79.47 107.88,80.52 109.00,79.40 Z M58.42,45.44 C65.67,43.90 73.06,38.72 75.82,33.24 C78.77,27.36 78.38,21.32 74.94,19.69 C70.63,17.65 64.77,21.40 61.86,28.06 C61.47,28.96 60.95,30.12 60.71,30.65 C60.05,32.08 58.73,35.57 57.69,38.62 C57.19,40.10 56.57,41.88 56.33,42.56 C55.40,45.15 55.99,45.95 58.42,45.44 Z"/></svg><span>Leo Automotives<small>Hosur, Tamil Nadu</small></span></a>
+<p style="margin-top:14px">Precision machined components for automotive manufacturers and Tier-1 suppliers, since 2015. ISO 9001:2015 certified.</p></div>
+<div><h3>Pages</h3><ul style="grid-template-columns:1fr 1fr"><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="capabilities.html">Capabilities</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="products.html">Products</a></li><li><a href="quality.html">Quality</a></li><li><a href="team.html">Team</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h3>Our plant</h3><ul><li>C-8, SIDCO Industrial Estate,<br>Hosur – 635126, Tamil Nadu</li></ul></div>
+<div><h3>Contact</h3><ul><li><a href="tel:+919944116666">+91 99441 16666</a></li><li><a href="mailto:leoautomotives@gmail.com">leoautomotives@gmail.com</a></li><li><a href="https://wa.me/919944116666" target="_blank" rel="noopener">WhatsApp us</a></li><li><a href="https://leoautomotives.com">leoautomotives.com</a></li></ul></div>
+</div>
+<div class="legal"><span>© <span class="yr">2026</span> Leo Automotives. All rights reserved.</span><span class="credit"><a href="https://www.webappstudio.in" target="_blank" rel="noopener"><span>Designed and developed by</span><img src="assets/webapp-studio-logo.svg" alt="Webapp Studio" width="114" height="24"></a></span></div>
+</div></div>
+</footer>
+<a class="wa" href="https://wa.me/919944116666" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></a>
+<script src="assets/site.js"></script>
+</body>
+</html>
