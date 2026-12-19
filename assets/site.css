@@ -334,3 +334,5 @@ main img,.pic img,.shot img,.prod img,.master img{-webkit-user-drag:none;user-dr
 .ind.pcard{padding:0;overflow:hidden}
 .ind.pcard h3{margin:0;padding:14px 18px 16px;font-size:17px}
 @media(max-width:600px){.ind.pcard h3{padding:10px 12px 12px;font-size:14.5px}}
+.ind.pcard{display:flex;flex-direction:column}
+.ind.pcard h3{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;text-wrap:balance;min-height:3.2em}
